@@ -1,0 +1,16 @@
+
+wp-content/uploads/
+wp-content/plugins/
+wp-content/upgrade/
+wp-content/themes/
+wp-content/languages/
+
+~$*
+
+
+
+
+
+
+wp-config.php
+*.log
